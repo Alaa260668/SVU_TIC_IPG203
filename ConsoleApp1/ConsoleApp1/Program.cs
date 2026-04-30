@@ -3,7 +3,7 @@ using System.Collections.Generic;
 
 namespace RestaurantOOP
 {
-    //  التجريد واجهة عامة لكل الأصناف
+    //  التجريد واجهة عامة
     public interface IMenuItem
     {
         void ShowDetails();
