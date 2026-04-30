@@ -211,7 +211,7 @@ namespace RestaurantOOP
         }
     }
 
-    // البرنامج الرئيسي نقطة البداية للتشغيل
+    // البرنامج الرئيسي 
     class Program
     {
         static void Main(string[] args)
